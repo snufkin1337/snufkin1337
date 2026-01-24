@@ -2,7 +2,7 @@
 class AboutMe {
 public:
     std::string GetName() {
-        return "Sinner";
+        return "coasy";
     }
 
     std::vector<std::string> GetCodingLanguages() {
