@@ -14,6 +14,14 @@ public:
         };
     }
 
+    std::vector<std::string> GetPassions() {
+        return {
+            "Game Hacking",
+            "Reverse Engineering",
+            "UI/UX Design"
+        };
+    }
+
     std::vector<std::string> GetSkills() {
         return { 
             "Git",
@@ -23,5 +31,5 @@ public:
     }
 };
 
-inline std::unique_ptr<AboutMe> g_AboutMe = std::make_unique<AboutMe>();
+std::unique_ptr<AboutMe> g_AboutMe = std::make_unique<AboutMe>();
 ```
