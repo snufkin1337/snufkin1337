@@ -30,6 +30,4 @@ public:
         };
     }
 };
-
-std::unique_ptr<AboutMe> g_AboutMe = std::make_unique<AboutMe>();
 ```
