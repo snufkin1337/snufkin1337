@@ -1,3 +1,4 @@
+```cpp
 namespace coasy {
 
 struct Profile {
@@ -31,3 +32,4 @@ struct Profile {
 inline const Profile profile{};
 
 } // namespace coasy
+```
