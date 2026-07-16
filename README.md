@@ -1,33 +1,33 @@
-```cpp
-class AboutMe {
-public:
-    std::string GetName() {
-        return "coasy";
-    }
+namespace coasy {
 
-    std::vector<std::string> GetCodingLanguages() {
-        return { 
-            "C++",
-            "C",
-            "Javascript",
-            "Lua"
-        };
-    }
+struct Profile {
+    std::string name = "coasy";
 
-    std::vector<std::string> GetPassions() {
-        return {
-            "Game Hacking",
-            "Reverse Engineering",
-            "UI/UX Design"
-        };
-    }
+    std::vector<std::string> languages{
+        "C++",
+        "C",
+        "JavaScript",
+        "Lua"
+    };
 
-    std::vector<std::string> GetSkills() {
-        return { 
-            "Git",
-            "Linux",
-            "Reverse Engineering"
-        };
-    }
+    std::vector<std::string> interests{
+        "Reverse Engineering",
+        "Game Hacking",
+        "Low-Level Programming",
+        "UI/UX Design"
+    };
+
+    std::vector<std::string> tools{
+        "Git",
+        "Linux",
+        "IDA Pro",
+        "Ghidra",
+        "x64dbg"
+    };
+
+    std::string status = "Always learning something new.";
 };
-```
+
+inline const Profile profile{};
+
+} // namespace coasy
