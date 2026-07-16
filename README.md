@@ -20,9 +20,9 @@ struct Profile {
 
     std::vector<std::string> tools{
         "Git",
-        "Linux",
+        "Scylla",
         "IDA Pro",
-        "Ghidra",
+        "dnSpy",
         "x64dbg"
     };
 
